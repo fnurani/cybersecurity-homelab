@@ -1,0 +1,17 @@
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Secrets — NEVER commit these
+*.env
+secrets.txt
+passwords.txt
