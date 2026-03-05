@@ -1,10 +1,10 @@
-# 🛡️ Cybersecurity Home Lab
+#  Cybersecurity Home Lab
 
 > A personal cybersecurity lab environment built on WSL2 + Kali Linux + DVWA to practice ethical hacking and security concepts.
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 - Build a safe, isolated environment to practice offensive and defensive security
 - Develop hands-on skills in network scanning, vulnerability assessment, and web exploitation
@@ -12,7 +12,7 @@
 
 ---
 
-## 🧰 Lab Environment
+##  Lab Environment
 
 | Component | Details |
 |-----------|---------|
@@ -25,7 +25,7 @@
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 cybersecurity-homelab/
@@ -48,7 +48,7 @@ cybersecurity-homelab/
 
 ---
 
-## 📚 Exercises Completed
+##  Exercises Completed
 
 | # | Exercise | Category | Difficulty | Status |
 |---|----------|----------|------------|--------|
@@ -58,7 +58,7 @@ cybersecurity-homelab/
 
 ---
 
-## 🛠️ Tools Used
+##  Tools Used
 
 - **Nmap** — Network scanner
 - **Burp Suite** — Web proxy / interceptor
@@ -67,20 +67,20 @@ cybersecurity-homelab/
 
 ---
 
-## 📜 Certifications In Progress
+##  Certifications In Progress
 
 - [ ] CompTIA Security+
 - [ ] TryHackMe SOC Level 1 Path
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 > This lab is for **educational purposes only**. All activities are performed in a controlled, isolated environment. Never use these techniques on systems you do not own or have explicit permission to test.
 
 ---
 
-## 👤 About Me
+##  About Me
 
 Aspiring cybersecurity professional based in **Malaysia 🇲🇾**, working towards my first role as a SOC Analyst or Junior Security Analyst.
 
